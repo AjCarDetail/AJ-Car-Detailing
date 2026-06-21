@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AJ Car Detailing</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Professional mobile and shop car detailing. Paint correction, ceramic coatings, interior deep cleaning.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <img src="images/logo.png" alt="AJ Car Detailing logo" class="logo">AJ Car Detailing
+      </a>
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="button">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Showroom Shine. Wherever You Are.</h1>
+        <p>Mobile and shop car detailing, paint correction, ceramic coating, and interior deep-clean services.</p>
+        <p class="hero-ctas">
+          <a href="tel:+17039361803" class="button primary">Call to Book (703-936-1803)</a>
+          <a href="sms:+17039361803?body=Hi%20AJ%2C%20I%27d%20like%20to%20book%20an%20appointment%20for%20my%20car." class="button ghost">SMS to Book</a>
+          <a href="#services" class="button ghost">View Services</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="services" class="container services">
+      <h2>Services</h2>
+      <div class="grid services-grid">
+        <article class="card">
+          <h3>Exterior Detail</h3>
+          <p>Wash, clay, polish, and sealant to restore gloss and protection.</p>
+        </article>
+        <article class="card">
+          <h3>Interior Detail</h3>
+          <p>Vacuum, steam, deep-clean upholstery and leather conditioning.</p>
+        </article>
+        <article class="card">
+          <h3>Ceramic Coating</h3>
+          <p>Long-term protection and hydrophobic finish for paint and wheels.</p>
+        </article>
+        <article class="card">
+          <h3>Paint Correction</h3>
+          <p>Multi-step polishing to remove swirl marks and scratches.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="container gallery">
+      <h2>Gallery</h2>
+      <div class="grid gallery-grid">
+        <img src="images/car-1.jpg" alt="Detailing before/after 1">
+        <img src="images/car-2.jpg" alt="Detailing before/after 2">
+        <img src="images/car-3.jpg" alt="Detailing before/after 3">
+      </div>
+      <p class="muted">Replace the images in /images with your sample photos. See README_IMAGES.md for instructions.</p>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>About AJ</h2>
+      <p>Family-owned detail shop with years of experience. We come to you or work in-shop — we aim for perfection in every vehicle.</p>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact & Booking</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p><strong>Phone:</strong> <a href="tel:+17039361803">703-936-1803</a></p>
+          <p><strong>Email:</strong> <a href="mailto:ajcardetailz@gmail.com">ajcardetailz@gmail.com</a></p>
+          <p>
+            <a href="tel:+17039361803" class="button primary">Call to Book</a>
+            <a href="sms:+17039361803?body=Hi%20AJ%2C%20I%27d%20like%20to%20book%20an%20appointment%20for%20my%20car." class="button ghost">SMS to Book</a>
+          </p>
+        </div>
+
+        <form id="contactForm" action="https://formspree.io/f/your-form-id" method="POST" class="contact-form">
+          <label>
+            Name
+            <input type="text" name="name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="_replyto" required>
+          </label>
+          <label>
+            Service interested in
+            <select name="service">
+              <option>Exterior Detail</option>
+              <option>Interior Detail</option>
+              <option>Ceramic Coating</option>
+              <option>Paint Correction</option>
+            </select>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4"></textarea>
+          </label>
+          <button type="submit" class="button primary">Send Request</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> AJ Car Detailing — Serving your area. | <a href="mailto:ajcardetailz@gmail.com">ajcardetailz@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
